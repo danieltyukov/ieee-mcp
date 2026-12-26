@@ -55,9 +55,9 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "pdfjs-dist": "^6.5.438",
-    "playwright-core": "^1.66.0",
+    "playwright-core": "^1.66.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -68,7 +68,7 @@
     "tsup": "^9.0.0",
     "tsx": "^4.23.16",
     "typescript": "~5.9.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "vitest": "^5.1.2"
   },
   "overrides": {
